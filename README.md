@@ -1,6 +1,6 @@
 # Debatefrog
 
-[Debatefrog.com](debatefrog.com) is a playful example implementation using the [Polyvise API](https://github.com/polyvise/polyvise-api) debate engine. It has a Next.js runtime, streaming debate updates, persistence adapters, model evaluations, and production deployment.
+[Debatefrog.com](https://debatefrog.com) is a playful example implementation using the [Polyvise API](https://github.com/polyvise/polyvise-api) debate engine. It has a Next.js runtime, streaming debate updates, persistence adapters, model evaluations, and production deployment.
 
 ## Run locally
 
